@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#172b55">
+<title>Seis meses contigo 💙</title>
+<style>
+:root{--navy:#172b55;--blue:#355b9b;--pale:#eaf0fb;--ink:#26334d;--cream:#fffdf9}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;font-family:Georgia,"Times New Roman",serif;color:var(--ink);background:radial-gradient(circle at 12% 15%,#dbe6fa 0 5%,transparent 18%),radial-gradient(circle at 88% 80%,#dbe6fa 0 6%,transparent 20%),linear-gradient(145deg,#f7f9ff,#e9effa);overflow-x:hidden}
+.hearts{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+.heart{position:absolute;bottom:-50px;color:#7292c7;opacity:.35;animation:rise linear infinite}
+@keyframes rise{to{transform:translateY(-115vh) rotate(25deg);opacity:0}}
+main{position:relative;z-index:1;max-width:760px;margin:0 auto;padding:36px 18px 60px}
+.hero{text-align:center;padding:38px 12px 24px}
+.kicker{font:600 11px Arial,sans-serif;letter-spacing:4px;text-transform:uppercase;color:#6079a7}
+h1{font-size:clamp(38px,8vw,64px);font-weight:normal;font-style:italic;color:var(--navy);margin:14px 0 8px}
+.subtitle{font-size:17px;color:#63769b}
+.seal{font-size:30px;margin:18px 0}
+.panel{background:rgba(255,253,249,.92);border:1px solid #d9e2f2;border-radius:24px;box-shadow:0 18px 55px #243d6818;padding:clamp(22px,5vw,44px);text-align:center}
+.intro{font-size:18px;line-height:1.65;max-width:520px;margin:0 auto 24px}
+button{border:0;border-radius:999px;padding:15px 27px;background:linear-gradient(135deg,#203b70,#5276b2);color:white;font-size:15px;letter-spacing:.3px;cursor:pointer;box-shadow:0 8px 22px #28477935;transition:transform .2s,box-shadow .2s}
+button:hover{transform:translateY(-2px);box-shadow:0 12px 26px #28477945}
+button:focus-visible{outline:3px solid #91aee0;outline-offset:4px}
+#letter{display:none;text-align:left;margin-top:30px;animation:appear .8s ease}
+#letter.open{display:block}
+@keyframes appear{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.letter-top{text-align:center;border-bottom:1px solid #dce4f1;padding-bottom:20px;margin-bottom:24px}
+.letter-top .small{font:11px Arial,sans-serif;letter-spacing:3px;text-transform:uppercase;color:#7387ac}
+.letter-top h2{font-size:30px;font-weight:normal;font-style:italic;color:var(--navy);margin:10px 0 0}
+.letter-body{font-size:17px;line-height:1.9;white-space:normal}
+.letter-body p{margin:0 0 18px}
+.signature{text-align:center;font-size:23px;font-style:italic;color:var(--navy);margin:28px 0 4px}
+.endnote{text-align:center;color:#8192b2;font-size:13px;margin-top:28px}
+.footer{text-align:center;font-size:12px;color:#7183a5;margin:24px 0}
+@media(max-width:480px){main{padding:18px 12px 40px}.hero{padding-top:28px}.panel{border-radius:19px}.letter-body{font-size:16px;line-height:1.8}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="hearts" aria-hidden="true">
+  <span class="heart" style="left:8%;font-size:25px;animation-duration:16s;animation-delay:-4s">♥</span>
+  <span class="heart" style="left:24%;font-size:17px;animation-duration:19s;animation-delay:-11s">♥</span>
+  <span class="heart" style="left:48%;font-size:30px;animation-duration:22s;animation-delay:-7s">♥</span>
+  <span class="heart" style="left:72%;font-size:21px;animation-duration:18s;animation-delay:-13s">♥</span>
+  <span class="heart" style="left:91%;font-size:28px;animation-duration:20s;animation-delay:-2s">♥</span>
+</div>
+<main>
+  <header class="hero">
+    <div class="kicker">Un pequeño recuerdo para nosotros</div>
+    <h1>6 meses a tu lado</h1>
+    <div class="subtitle">Y todavía me quedan tantas cosas bonitas por vivir contigo.</div>
+    <div class="seal">💙</div>
+  </header>
+  <section class="panel">
+    <p class="intro">Preparé esto para ti, porque hay cosas que a veces no me salen tan fácil decir en persona, pero que quiero que sepas.</p>
+    <button id="openBtn" type="button" aria-expanded="false" aria-controls="letter">Abrir mi carta 💌</button>
+    <article id="letter">
+      <div class="letter-top">
+        <div class="small">Para la persona que quiero</div>
+        <h2>Felices seis meses, mi amor</h2>
+      </div>
+      <div class="letter-body">
+        <p>Mi amor, feliz 6 meses. ❤️ No sabes lo feliz que me hace poder decir que llevamos medio año juntos. Puede que para algunas personas seis meses no parezcan tanto, pero para mí significan muchísimo, porque en este tiempo te has vuelto alguien demasiado importante en mi vida.</p>
+        <p>Me pongo a pensar en todo lo que hemos vivido y me doy cuenta de que hasta los momentos más simples se vuelven especiales cuando estoy contigo. Nuestra salida al parque, los ratitos juntos y esos recuerdos que quizás parecen pequeños, pero que yo guardo con muchísimo cariño. También me acuerdo de cuando conociste a Wanda. Son cosas que no quiero olvidar, porque forman parte de nuestra historia.</p>
+        <p>Quiero que sepas que valoro mucho tu forma de quererme, tus detalles, tu compañía y todo lo que eres. No digo que seamos perfectos, porque sé que a veces nos equivocamos o no sabemos cómo expresar lo que sentimos. Yo también tengo cosas que mejorar, y quiero hacerlo, no solamente decirlo. Quiero aprender a entenderte mejor, cuidarte y demostrarte con hechos lo importante que eres para mí.</p>
+        <p>Sé que ahora vienen estos tres meses en los que no podremos hablar como quisiéramos, y no te voy a mentir: voy a extrañarte muchísimo. Pero no quiero que ese tiempo nos haga olvidar todo lo bonito que tenemos. Quiero que sigamos eligiéndonos, que tengamos paciencia y que recordemos que esto vale la pena. No tienes que sentir que debes estar bien todo el tiempo ni que tienes que demostrarme nada; quiero que también puedas vivir este tiempo tranquila.</p>
+        <p>Y aunque todavía no tengamos una telaraña como Spider-Man para aparecer al lado del otro cuando nos extrañemos, quiero que recuerdes que estoy aquí, que pienso en ti y que tengo muchas ganas de volver a compartir momentos contigo. Entre tantas personas y tantos caminos, me alegra que nos hayamos encontrado.</p>
+        <p>Gracias por estos seis meses, por cada recuerdo, por cada risa, por cada abrazo y por dejarme ser parte de tu vida. No sé qué nos espera más adelante, pero sí sé que quiero seguir construyendo esta historia contigo, paso a paso, cuidando lo que tenemos y disfrutando cada momento que podamos compartir.</p>
+        <p>Te amo muchísimo, mi niña. Estoy muy feliz por estos seis meses y espero que este sea solamente uno de muchos aniversarios más. Felices seis meses para nosotros, mi amor. 💙</p>
+      </div>
+      <div class="signature">Con todo mi amor, para ti. 💙</div>
+      <div class="endnote">Nuestra historia todavía tiene muchas páginas por escribir.</div>
+    </article>
+  </section>
+  <div class="footer">Hecho con cariño · 6 meses juntos</div>
+</main>
+<script>
+const button=document.getElementById('openBtn');
+const letter=document.getElementById('letter');
+button.addEventListener('click',()=>{
+  const isOpen=letter.classList.toggle('open');
+  button.setAttribute('aria-expanded',String(isOpen));
+  button.textContent=isOpen?'Volver a cerrar la carta 💙':'Abrir mi carta 💌';
+  if(isOpen) setTimeout(()=>letter.scrollIntoView({behavior:'smooth',block:'start'}),80);
+});
+</script>
+</body>
+</html>
